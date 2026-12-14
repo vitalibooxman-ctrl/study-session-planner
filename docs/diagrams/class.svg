@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="950" viewBox="0 0 1500 950" role="img" aria-labelledby="title description">
+<title id="title">Class diagram</title><desc id="description">Core Java classes and their principal relationships for the interface, planning and local storage.</desc>
+<defs><marker id="arrow" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#205a88" stroke-width="1.3"/></marker></defs>
+<rect x="0" y="0" width="1500" height="950" rx="0" fill="#f4f7fa" stroke="none" stroke-width="1.5"/>
+<text x="40" y="59" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#19263d" text-anchor="start">Class diagram</text>
+<polyline points="40,82 1460,82" fill="none" stroke="#c8d4df" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="40" y="125" width="310" height="84" rx="0" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="40" y="125" width="310" height="42" rx="0" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="195.0" y="153" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#19263d" text-anchor="middle">Main</text>
+<text x="53" y="193" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">+ main(args: String[]): void</text>
+<rect x="40" y="350" width="333" height="276" rx="0" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="40" y="350" width="333" height="42" rx="0" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="206.5" y="378" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#19263d" text-anchor="middle">PlannerPanel</text>
+<text x="53" y="418" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- store: PlannerStore</text>
+<text x="53" y="443" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- state: PlannerState</text>
+<text x="53" y="468" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- suggestion: Suggestion</text>
+<polyline points="40,484 373,484" fill="none" stroke="#6a8094" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="53" y="510" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- addTask(): void</text>
+<text x="53" y="535" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- editEstimate(): void</text>
+<text x="53" y="560" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- buildSuggestion(): void</text>
+<text x="53" y="585" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- saveSuggestion(): void</text>
+<text x="53" y="610" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- markCompleted(task: Task): void</text>
+<rect x="465" y="125" width="509" height="151" rx="0" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="465" y="125" width="509" height="42" rx="0" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="719.5" y="153" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#19263d" text-anchor="middle">PlannerStore</text>
+<text x="478" y="193" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- file: Path</text>
+<polyline points="465,209 974,209" fill="none" stroke="#6a8094" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="478" y="235" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">+ load(): PlannerState</text>
+<text x="478" y="260" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">+ save(state: PlannerState): void</text>
+<rect x="465" y="375" width="509" height="168" rx="0" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="465" y="375" width="509" height="59" rx="0" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="719.5" y="396" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#4b6176" text-anchor="middle">«record»</text>
+<text x="719.5" y="420" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#19263d" text-anchor="middle">PlannerState</text>
+<text x="478" y="460" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- tasks: List&lt;Task&gt;</text>
+<text x="478" y="485" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- activePlan: Optional&lt;StudyPlan&gt;</text>
+<polyline points="465,501 974,501" fill="none" stroke="#6a8094" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="478" y="527" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">+ empty(): PlannerState</text>
+<rect x="465" y="625" width="267" height="293" rx="0" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="465" y="625" width="267" height="59" rx="0" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="598.5" y="646" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#4b6176" text-anchor="middle">«record»</text>
+<text x="598.5" y="670" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#19263d" text-anchor="middle">Task</text>
+<text x="478" y="710" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- id: int</text>
+<text x="478" y="735" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- name: String</text>
+<text x="478" y="760" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- course: String</text>
+<text x="478" y="785" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- dueDate: LocalDate</text>
+<text x="478" y="810" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- minutes: int</text>
+<text x="478" y="835" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- completed: boolean</text>
+<polyline points="465,851 732,851" fill="none" stroke="#6a8094" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="478" y="877" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">+ withMinutes(int): Task</text>
+<text x="478" y="902" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">+ markCompleted(): Task</text>
+<rect x="748" y="625" width="249" height="126" rx="0" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="748" y="625" width="249" height="59" rx="0" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="872.5" y="646" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#4b6176" text-anchor="middle">«record»</text>
+<text x="872.5" y="670" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#19263d" text-anchor="middle">StudyPlan</text>
+<text x="761" y="710" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- availableMinutes: int</text>
+<text x="761" y="735" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- taskIds: List&lt;Integer&gt;</text>
+<rect x="1060" y="125" width="400" height="109" rx="0" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="1060" y="125" width="400" height="42" rx="0" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="1260.0" y="153" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#19263d" text-anchor="middle">SessionPlanner</text>
+<text x="1073" y="193" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">+ propose(tasks: List&lt;Task&gt;,</text>
+<text x="1073" y="218" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">  availableMinutes: int): Suggestion</text>
+<rect x="1060" y="375" width="400" height="193" rx="0" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="1060" y="375" width="400" height="59" rx="0" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="1260.0" y="396" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#4b6176" text-anchor="middle">«record»</text>
+<text x="1260.0" y="420" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#19263d" text-anchor="middle">SessionPlanner.Suggestion</text>
+<text x="1073" y="460" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- availableMinutes: int</text>
+<text x="1073" y="485" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- included: List&lt;Task&gt;</text>
+<text x="1073" y="510" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- excluded: List&lt;SkippedTask&gt;</text>
+<polyline points="1060,526 1460,526" fill="none" stroke="#6a8094" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1073" y="552" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">+ totalMinutes(): int</text>
+<rect x="1060" y="625" width="400" height="126" rx="0" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="1060" y="625" width="400" height="59" rx="0" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="1260.0" y="646" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#4b6176" text-anchor="middle">«record»</text>
+<text x="1260.0" y="670" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#19263d" text-anchor="middle">SessionPlanner.SkippedTask</text>
+<text x="1073" y="710" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- task: Task</text>
+<text x="1073" y="735" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#19263d" text-anchor="start">- remainingMinutes: int</text>
+<polyline points="194,209 194,350" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="204" y="290" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">opens</text>
+<polyline points="350,153 465,153" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="371" y="142" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">creates</text>
+<polyline points="373,374 404,374 404,221 465,221" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="414" y="211" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">1 store</text>
+<polyline points="373,421 431,421 431,326 1245,326 1245,234" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="963" y="313" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">calls propose()</text>
+<polyline points="373,473 465,473" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="388" y="462" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">1 state</text>
+<polyline points="716,276 716,375" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="725" y="356" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">loads / saves</text>
+<polyline points="590,543 590,625" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="601" y="600" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">0..* tasks</text>
+<polyline points="860,543 860,625" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="870" y="600" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">0..1 activePlan</text>
+<polyline points="1312,234 1312,375" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="1322" y="356" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">returns</text>
+<polyline points="1272,568 1272,625" fill="none" stroke="#205a88" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1282" y="600" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4b6176" text-anchor="start">0..* excluded</text>
+<polyline points="114,626 114,694" fill="none" stroke="#205a88" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="126" y="669" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#4b6377">3 tables</text>
+<polyline points="332,626 332,659 396,659 396,862 373,862" fill="none" stroke="#205a88" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="406" y="849" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#4b6377">styles</text>
+<rect x="40" y="694" width="333" height="102" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="40" y="694" width="333" height="42" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="206.5" y="722" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#19263d">TaskTable</text>
+<text x="53" y="760" font-family="Menlo, Consolas, monospace" font-size="15" fill="#19263d">~ replaceTasks(tasks: List&lt;Task&gt;)</text>
+<text x="53" y="784" font-family="Menlo, Consolas, monospace" font-size="15" fill="#19263d">~ selectedTask(): Task</text>
+<rect x="40" y="827" width="333" height="84" fill="#ffffff" stroke="#205a88" stroke-width="1.5"/>
+<rect x="40" y="827" width="333" height="42" fill="#e6f1fa" stroke="#205a88" stroke-width="1.5"/>
+<text x="206.5" y="855" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#19263d">PlannerTheme</text>
+<text x="53" y="895" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#19263d">Shared palette and Swing control styling</text>
+</svg>
